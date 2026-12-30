@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Book</title>
+<link rel="stylesheet" href="./css/style.css">
+<link rel="stylesheet" href="./css/responsive.css">
+</head>
+<body>
+<header>
+  <h1>Contact Book</h1>
+  <p>All your contacts in one place.</p>
+  <a href="documentation.pdf" class="doc-button" target="_blank">Documentation</a>
+</header>
+<main>
+  <div class="bar">
+    <button id="add-btn">+ Add Contact</button>
+    <button id="tags-btn">Tags</button>
+    <button id="dup-btn">Find Duplicates</button>
+    <button id="import-btn">Import / Export</button>
+  </div>
+  <input id="search" type="search" placeholder="Search name, phone, email, company, tag or note" aria-label="Search contacts">
+  <div class="bar">
+    <label>Sort by <select id="sort"><option value="first">First name</option><option value="last">Last name</option></select></label>
+    <span id="count"></span>
+  </div>
+  <nav id="groups" class="bar" aria-label="Groups"></nav>
+  <nav id="az" class="bar" aria-label="A to Z index"></nav>
+  <section id="list" aria-live="polite"></section>
+</main>
+<footer>Contact Book &copy; 2026 | Varisha V</footer>
+<dialog id="box"></dialog>
+<script src="./js/storage.js"></script>
+<script src="./js/ui.js"></script>
+<script src="./js/transfer.js"></script>
+<script src="./js/app.js"></script>
+</body>
+</html>

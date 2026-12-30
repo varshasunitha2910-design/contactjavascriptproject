@@ -1,0 +1,5 @@
+@media (max-width:600px) {
+  .bar > button { flex:1 1 45%; }
+  #groups > button, #az > button { flex:0 0 auto; }
+  .pair { flex-wrap:wrap; }
+}
